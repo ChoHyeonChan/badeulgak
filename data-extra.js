@@ -1,7 +1,20 @@
 // 자동 생성 파일 — 직접 수정 금지 (scripts/fetch-data.mjs가 갱신)
 // 출처: 복지로 중앙부처복지서비스 (한국사회보장정보원, data.go.kr) — 원문 인용
-// 갱신: 2026-11-09 / 목록 461건, 상세 461건
+// 갱신: 2026-11-16 / 목록 461건, 상세 461건
 const EXTRA_PROGRAMS = [
+ {
+  "id": "WLF00003254",
+  "name": "청소년방과후아카데미운영지원",
+  "summary": "방과후 돌봄이 필요한 취약계층 청소년에게 체험활동, 학습지원, 급식, 상담 등 종합서비스 제공을 통한 건강한 성장과 자립을 지원합니다.",
+  "agency": "성평등가족부",
+  "life": "아동,청소년",
+  "target": "다문화·탈북민,다자녀,장애인,저소득,한부모·조손",
+  "theme": "생활지원,교육",
+  "apply": "N",
+  "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003254&amp;wlfareInfoReldBztpCd=01",
+  "target_detail": "방과 후 돌봄이 필요한 취약계층 청소년(초4~중3)을 대상으로 합니다.&#13;",
+  "content": "방과 후 돌봄이 필요한 청소년에게 체험활동, 학습지원, 급식, 상담 등 종합서비스를 제공하며, 다음과 같은 활동을 합니다. &#13;청소년 체험활동, 기초학습 지원활동, 급식 및 상담, 부모교육 및 캠프 등 특별 활동, 귀가 지도&#13;방과 후부터 1일 4시간 이상 연중 운영&#13;"
+ },
  {
   "id": "WLF00000781",
   "name": "여성청소년 생리용품 지원",
@@ -222,19 +235,6 @@ const EXTRA_PROGRAMS = [
   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006294&amp;wlfareInfoReldBztpCd=01",
   "target_detail": "장애인복지법 제32조 및 동 법 시행령, 시행규칙에 따른 장애정도판정기준에 맞으면 장애인 등록증을 발급할 수 있다.&#13;",
   "content": "등록된 장애인에 대한 복지서비스에 대한 자세한 안내는 관할 주소지 행정복지센터에 문의하여 주시기 바랍니다."
- },
- {
-  "id": "WLF00003254",
-  "name": "청소년방과후아카데미운영지원",
-  "summary": "방과후 돌봄이 필요한 취약계층 청소년에게 체험활동, 학습지원, 급식, 상담 등 종합서비스 제공을 통한 건강한 성장과 자립을 지원합니다.",
-  "agency": "성평등가족부",
-  "life": "아동,청소년",
-  "target": "다문화·탈북민,다자녀,장애인,저소득,한부모·조손",
-  "theme": "생활지원,교육",
-  "apply": "N",
-  "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003254&amp;wlfareInfoReldBztpCd=01",
-  "target_detail": "방과 후 돌봄이 필요한 취약계층 청소년(초4~중3)을 대상으로 합니다.&#13;",
-  "content": "방과 후 돌봄이 필요한 청소년에게 체험활동, 학습지원, 급식, 상담 등 종합서비스를 제공하며, 다음과 같은 활동을 합니다. &#13;청소년 체험활동, 기초학습 지원활동, 급식 및 상담, 부모교육 및 캠프 등 특별 활동, 귀가 지도&#13;방과 후부터 1일 4시간 이상 연중 운영&#13;"
  },
  {
   "id": "WLF00003283",
